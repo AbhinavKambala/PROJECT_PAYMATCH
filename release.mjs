@@ -14,6 +14,8 @@ const licenses = pkgs
   )
   .join("\n\n");
 writeFileSync("dist/THIRD-PARTY.txt", licenses);
-mkdirSync("docs", { recursive: true });
-// Keep a ready-to-publish build for GitHub Pages branch deployment.
-cpSync("dist", "docs", { recursive: true });
+if (!process.argv.includes("--dist-only")) {
+  // Keep a ready-to-publish build for GitHub Pages branch deployment.
+  mkdirSync("docs", { recursive: true });
+  cpSync("dist", "docs", { recursive: true });
+}

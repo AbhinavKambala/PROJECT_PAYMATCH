@@ -12,6 +12,12 @@ A clinic receptionist hears three ₹500 payment announcements in one minute. Wh
 4. Open **Closing summary**. With all demo bills resolved, ₹1,000 in cash and ₹6,000 in UPI should account for ₹7,000 billed. Reopen a bill to see why matching totals alone cannot close the day.
 5. Choose **Reset demo** to repeat. Any saved notes and activity for this shift will be replaced.
 
+## Deploy to Vercel
+
+Push the project files to GitHub and [import the repository into Vercel](https://vercel.com/new). Select the root containing `package.json` and `vercel.json`. Use Node.js 24.x and click **Deploy**.
+
+Vercel runs `npm ci`, builds the Vite app, adds third-party notices and publishes `dist/`. No environment variables or database are required. Shift data stays in the current browser. Use demo records only.
+
 ## Publish without a build
 
 The repository includes a static site in **docs/**. Extract the ZIP and commit its contents at the repository root. Keep the directory structure intact. In GitHub Pages settings select branch deployment, your main branch and the **/docs** folder. The repository root contains the development entry point. Use the published Pages URL to share the demo.
